@@ -1,0 +1,16 @@
+{
+  "name": "node-npm-pack-preview",
+  "version": "1.0.0",
+  "description": "Safe local preview of npm package contents",
+  "type": "commonjs",
+  "bin": {
+    "npm-pack-preview": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js .",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
